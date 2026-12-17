@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atividade Web — Programa Trilhas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #1f2937;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 16px;
+    }
+
+    .caixa {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 24px;
+      max-width: 440px;
+      width: 100%;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      text-align: center;
+    }
+
+    button {
+      margin-top: 14px;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      background: #2563eb;
+      color: #ffffff;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #mensagem {
+      margin-top: 14px;
+      font-weight: bold;
+      color: #1e3a8a;
+    }
+  </style>
+</head>
+<body>
+  <div class="caixa">
+    <h1>Atividade HTML, CSS e JS</h1>
+    <p>Exemplo prático de interação no navegador para o Programa Trilhas.</p>
+    <button id="btnAcao">Marcar atividade como pronta</button>
+    <p id="mensagem"></p>
+  </div>
+
+  <script>
+    const botao = document.getElementById("btnAcao");
+    const mensagem = document.getElementById("mensagem");
+
+    botao.addEventListener("click", () => {
+      mensagem.textContent = "Atividade concluída e testada com sucesso!";
+    });
+  </script>
+</body>
+</html>
